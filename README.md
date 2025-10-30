@@ -16,7 +16,7 @@
 
 Pour l’**installation**, j’ai choisi Windows Installer et installé la version typique :
 
-![[Pasted image 20251030205138.png]]
+![Pasted image 20251030205138.png]
 *Après installation, je peux la voir comme une application même si elle n’ouvre pas
 
 ![[Pasted image 20251030205218.png]]
